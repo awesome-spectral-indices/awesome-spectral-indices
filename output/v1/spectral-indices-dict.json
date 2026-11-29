@@ -38,7 +38,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 153,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 39.63,
                             "percentile_similar_age": 26.83,
@@ -106,7 +106,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 153,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 39.63,
                             "percentile_similar_age": 26.83,
@@ -175,7 +175,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 147,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 35.91,
                             "percentile_similar_age": 65.0,
@@ -240,19 +240,19 @@
                         "Olga B. Chivkunova"
                     ],
                     "citations_metrics": {
-                        "citation_count": 39,
-                        "date": "2026-11-22",
+                        "citation_count": 13,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 15.79,
+                            "percentile": 9.91,
                             "percentile_similar_age": 9.76,
-                            "rank": 273,
+                            "rank": 292,
                             "rank_similar_age": 38,
                             "similar_age_count": 41
                         },
                         "within_application_domain": {
-                            "percentile": 13.62,
+                            "percentile": 7.51,
                             "percentile_similar_age": 9.09,
-                            "rank": 185,
+                            "rank": 198,
                             "rank_similar_age": 31,
                             "similar_age_count": 33
                         }
@@ -308,19 +308,19 @@
                         "Olga B. Chivkunova"
                     ],
                     "citations_metrics": {
-                        "citation_count": 39,
-                        "date": "2026-11-22",
+                        "citation_count": 13,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 15.79,
+                            "percentile": 9.91,
                             "percentile_similar_age": 9.76,
-                            "rank": 274,
+                            "rank": 293,
                             "rank_similar_age": 39,
                             "similar_age_count": 41
                         },
                         "within_application_domain": {
-                            "percentile": 13.62,
+                            "percentile": 7.51,
                             "percentile_similar_age": 9.09,
-                            "rank": 186,
+                            "rank": 199,
                             "rank_similar_age": 32,
                             "similar_age_count": 33
                         }
@@ -394,8 +394,8 @@
                         "D. Tanre"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1202,
-                        "date": "2026-11-22",
+                        "citation_count": 1205,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 85.76,
                             "percentile_similar_age": 60.87,
@@ -472,7 +472,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 1524,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 88.54,
                             "percentile_similar_age": 87.5,
@@ -542,8 +542,8 @@
                         "S. Miyatake"
                     ],
                     "citations_metrics": {
-                        "citation_count": 496,
-                        "date": "2026-11-22",
+                        "citation_count": 504,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 66.56,
                             "percentile_similar_age": 46.94,
@@ -610,8 +610,8 @@
                         "Simon R. Proud"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1975,
-                        "date": "2026-11-22",
+                        "citation_count": 1988,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 91.64,
                             "percentile_similar_age": 100.0,
@@ -680,8 +680,8 @@
                         "Simon R. Proud"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1975,
-                        "date": "2026-11-22",
+                        "citation_count": 1988,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 91.64,
                             "percentile_similar_age": 100.0,
@@ -738,7 +738,7 @@
                     "corpus_id": 128035828,
                     "paper_id": "61d68ec6ea172457a17810a998edaefca0c0bc9c"
                 },
-                "source_link_status": "operational",
+                "source_link_status": "down",
                 "source_link_type": "other",
                 "source_metadata": {
                     "authors": [
@@ -746,7 +746,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 40,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 16.1,
                             "percentile_similar_age": 50.0,
@@ -837,7 +837,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 42,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 16.72,
                             "percentile_similar_age": 6.0,
@@ -901,8 +901,8 @@
                         "Federico Filipponi"
                     ],
                     "citations_metrics": {
-                        "citation_count": 105,
-                        "date": "2026-11-22",
+                        "citation_count": 106,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 33.13,
                             "percentile_similar_age": 48.21,
@@ -968,8 +968,8 @@
                         "Richard E Walker"
                     ],
                     "citations_metrics": {
-                        "citation_count": 644,
-                        "date": "2026-11-22",
+                        "citation_count": 645,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 74.61,
                             "percentile_similar_age": 66.67,
@@ -1041,8 +1041,8 @@
                         "S. Miyatake"
                     ],
                     "citations_metrics": {
-                        "citation_count": 496,
-                        "date": "2026-11-22",
+                        "citation_count": 504,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 66.56,
                             "percentile_similar_age": 46.94,
@@ -1109,8 +1109,8 @@
                         "Richard Escadafal"
                     ],
                     "citations_metrics": {
-                        "citation_count": 187,
-                        "date": "2026-11-22",
+                        "citation_count": 188,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 46.44,
                             "percentile_similar_age": 14.63,
@@ -1178,8 +1178,8 @@
                         "Richard Escadafal"
                     ],
                     "citations_metrics": {
-                        "citation_count": 187,
-                        "date": "2026-11-22",
+                        "citation_count": 188,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 46.44,
                             "percentile_similar_age": 14.63,
@@ -1247,7 +1247,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 81,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 26.01,
                             "percentile_similar_age": 37.14,
@@ -1316,7 +1316,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 336,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 57.28,
                             "percentile_similar_age": 68.29,
@@ -1384,7 +1384,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 87,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 27.24,
                             "percentile_similar_age": 22.22,
@@ -1454,7 +1454,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 80,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 25.39,
                             "percentile_similar_age": 9.76,
@@ -1522,11 +1522,11 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 6,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 5.57,
+                            "percentile": 4.95,
                             "percentile_similar_age": null,
-                            "rank": 306,
+                            "rank": 308,
                             "rank_similar_age": null,
                             "similar_age_count": 0
                         },
@@ -1588,18 +1588,18 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 37,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 14.86,
+                            "percentile": 15.48,
                             "percentile_similar_age": 7.84,
-                            "rank": 276,
+                            "rank": 274,
                             "rank_similar_age": 48,
                             "similar_age_count": 51
                         },
                         "within_application_domain": {
-                            "percentile": 12.68,
+                            "percentile": 13.62,
                             "percentile_similar_age": 13.64,
-                            "rank": 187,
+                            "rank": 185,
                             "rank_similar_age": 20,
                             "similar_age_count": 22
                         }
@@ -1657,18 +1657,18 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 366,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 60.06,
+                            "percentile": 59.13,
                             "percentile_similar_age": 84.21,
-                            "rank": 130,
+                            "rank": 133,
                             "rank_similar_age": 7,
                             "similar_age_count": 38
                         },
                         "within_application_domain": {
-                            "percentile": 45.54,
+                            "percentile": 44.13,
                             "percentile_similar_age": 78.57,
-                            "rank": 117,
+                            "rank": 120,
                             "rank_similar_age": 4,
                             "similar_age_count": 14
                         }
@@ -1727,18 +1727,18 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 35,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 14.55,
+                            "percentile": 15.17,
                             "percentile_similar_age": 12.86,
-                            "rank": 277,
+                            "rank": 275,
                             "rank_similar_age": 62,
                             "similar_age_count": 70
                         },
                         "within_application_domain": {
-                            "percentile": 12.21,
+                            "percentile": 13.15,
                             "percentile_similar_age": 16.67,
-                            "rank": 188,
+                            "rank": 186,
                             "rank_similar_age": 31,
                             "similar_age_count": 36
                         }
@@ -1800,13 +1800,13 @@
                         "Pingxiang Li"
                     ],
                     "citations_metrics": {
-                        "citation_count": 150,
-                        "date": "2026-11-22",
+                        "citation_count": 151,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 37.77,
-                            "percentile_similar_age": 62.5,
-                            "rank": 202,
-                            "rank_similar_age": 22,
+                            "percentile": 38.7,
+                            "percentile_similar_age": 67.86,
+                            "rank": 199,
+                            "rank_similar_age": 19,
                             "similar_age_count": 56
                         },
                         "within_application_domain": {
@@ -1873,13 +1873,13 @@
                         "Pingxiang Li"
                     ],
                     "citations_metrics": {
-                        "citation_count": 150,
-                        "date": "2026-11-22",
+                        "citation_count": 151,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 37.77,
-                            "percentile_similar_age": 62.5,
-                            "rank": 203,
-                            "rank_similar_age": 23,
+                            "percentile": 38.7,
+                            "percentile_similar_age": 67.86,
+                            "rank": 200,
+                            "rank_similar_age": 20,
                             "similar_age_count": 56
                         },
                         "within_application_domain": {
@@ -1948,13 +1948,13 @@
                         "Pingxiang Li"
                     ],
                     "citations_metrics": {
-                        "citation_count": 150,
-                        "date": "2026-11-22",
+                        "citation_count": 151,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 37.77,
-                            "percentile_similar_age": 62.5,
-                            "rank": 204,
-                            "rank_similar_age": 24,
+                            "percentile": 38.7,
+                            "percentile_similar_age": 67.86,
+                            "rank": 201,
+                            "rank_similar_age": 21,
                             "similar_age_count": 56
                         },
                         "within_application_domain": {
@@ -2021,13 +2021,13 @@
                         "Pingxiang Li"
                     ],
                     "citations_metrics": {
-                        "citation_count": 150,
-                        "date": "2026-11-22",
+                        "citation_count": 151,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 37.77,
-                            "percentile_similar_age": 62.5,
-                            "rank": 205,
-                            "rank_similar_age": 25,
+                            "percentile": 38.7,
+                            "percentile_similar_age": 67.86,
+                            "rank": 202,
+                            "rank_similar_age": 22,
                             "similar_age_count": 56
                         },
                         "within_application_domain": {
@@ -2087,8 +2087,8 @@
                         "Mark N. Merzlyak"
                     ],
                     "citations_metrics": {
-                        "citation_count": 2436,
-                        "date": "2026-11-22",
+                        "citation_count": 2447,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 94.74,
                             "percentile_similar_age": 91.53,
@@ -2154,8 +2154,8 @@
                         "Mark N. Merzlyak"
                     ],
                     "citations_metrics": {
-                        "citation_count": 2436,
-                        "date": "2026-11-22",
+                        "citation_count": 2447,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 94.74,
                             "percentile_similar_age": 91.53,
@@ -2218,7 +2218,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 3,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 4.02,
                             "percentile_similar_age": 45.83,
@@ -2285,18 +2285,18 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 95,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 29.72,
+                            "percentile": 30.03,
                             "percentile_similar_age": 14.63,
-                            "rank": 228,
+                            "rank": 227,
                             "rank_similar_age": 36,
                             "similar_age_count": 41
                         },
                         "within_application_domain": {
-                            "percentile": 21.6,
+                            "percentile": 22.07,
                             "percentile_similar_age": 13.04,
-                            "rank": 168,
+                            "rank": 167,
                             "rank_similar_age": 21,
                             "similar_age_count": 23
                         }
@@ -2353,18 +2353,18 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 95,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 29.72,
+                            "percentile": 30.03,
                             "percentile_similar_age": 14.63,
-                            "rank": 229,
+                            "rank": 228,
                             "rank_similar_age": 37,
                             "similar_age_count": 41
                         },
                         "within_application_domain": {
-                            "percentile": 21.6,
+                            "percentile": 22.07,
                             "percentile_similar_age": 13.04,
-                            "rank": 169,
+                            "rank": 168,
                             "rank_similar_age": 22,
                             "similar_age_count": 23
                         }
@@ -2462,7 +2462,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 180,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 44.89,
                             "percentile_similar_age": 44.68,
@@ -2533,13 +2533,13 @@
                         "Pingxiang Li"
                     ],
                     "citations_metrics": {
-                        "citation_count": 150,
-                        "date": "2026-11-22",
+                        "citation_count": 151,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 37.77,
-                            "percentile_similar_age": 62.5,
-                            "rank": 206,
-                            "rank_similar_age": 26,
+                            "percentile": 38.7,
+                            "percentile_similar_age": 67.86,
+                            "rank": 203,
+                            "rank_similar_age": 23,
                             "similar_age_count": 56
                         },
                         "within_application_domain": {
@@ -2606,7 +2606,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 161,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 40.87,
                             "percentile_similar_age": 36.59,
@@ -2676,13 +2676,13 @@
                         "Pingxiang Li"
                     ],
                     "citations_metrics": {
-                        "citation_count": 150,
-                        "date": "2026-11-22",
+                        "citation_count": 151,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 37.77,
-                            "percentile_similar_age": 62.5,
-                            "rank": 207,
-                            "rank_similar_age": 27,
+                            "percentile": 38.7,
+                            "percentile_similar_age": 67.86,
+                            "rank": 204,
+                            "rank_similar_age": 24,
                             "similar_age_count": 56
                         },
                         "within_application_domain": {
@@ -2736,7 +2736,7 @@
                 "source_metadata": {
                     "citations_metrics": {
                         "citation_count": 0,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 0.62,
                             "percentile_similar_age": 4.35,
@@ -2798,7 +2798,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 70,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 23.84,
                             "percentile_similar_age": 15.38,
@@ -2866,11 +2866,11 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 31,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 14.24,
+                            "percentile": 14.86,
                             "percentile_similar_age": 22.37,
-                            "rank": 278,
+                            "rank": 276,
                             "rank_similar_age": 60,
                             "similar_age_count": 76
                         },
@@ -2941,7 +2941,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 234,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 50.15,
                             "percentile_similar_age": 85.71,
@@ -3015,7 +3015,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 234,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 50.15,
                             "percentile_similar_age": 85.71,
@@ -3081,7 +3081,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 56,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 21.98,
                             "percentile_similar_age": 60.38,
@@ -3147,20 +3147,20 @@
                         "Shoba Periasamy"
                     ],
                     "citations_metrics": {
-                        "citation_count": 194,
-                        "date": "2026-11-22",
+                        "citation_count": 196,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 47.06,
-                            "percentile_similar_age": 80.36,
-                            "rank": 172,
-                            "rank_similar_age": 12,
+                            "percentile": 47.37,
+                            "percentile_similar_age": 82.14,
+                            "rank": 171,
+                            "rank_similar_age": 11,
                             "similar_age_count": 56
                         },
                         "within_application_domain": {
-                            "percentile": 32.86,
-                            "percentile_similar_age": 73.08,
-                            "rank": 144,
-                            "rank_similar_age": 8,
+                            "percentile": 33.33,
+                            "percentile_similar_age": 76.92,
+                            "rank": 143,
+                            "rank_similar_age": 7,
                             "similar_age_count": 26
                         }
                     },
@@ -3214,7 +3214,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 172,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 44.58,
                             "percentile_similar_age": 78.33,
@@ -3314,7 +3314,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 291,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 54.18,
                             "percentile_similar_age": 39.22,
@@ -3385,7 +3385,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 291,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 54.18,
                             "percentile_similar_age": 39.22,
@@ -3456,7 +3456,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 291,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 54.18,
                             "percentile_similar_age": 39.22,
@@ -3527,7 +3527,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 291,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 54.18,
                             "percentile_similar_age": 39.22,
@@ -3600,7 +3600,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 291,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 54.18,
                             "percentile_similar_age": 39.22,
@@ -3665,8 +3665,8 @@
                         "Fran\u00e7ois-Marie Breon"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1253,
-                        "date": "2026-11-22",
+                        "citation_count": 1255,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 86.38,
                             "percentile_similar_age": 45.45,
@@ -3753,7 +3753,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 78,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 24.77,
                             "percentile_similar_age": 34.29,
@@ -3822,7 +3822,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 107,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 33.75,
                             "percentile_similar_age": 37.04,
@@ -3892,8 +3892,8 @@
                         "Mustafa Ustuner"
                     ],
                     "citations_metrics": {
-                        "citation_count": 246,
-                        "date": "2026-11-22",
+                        "citation_count": 247,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 51.39,
                             "percentile_similar_age": 85.71,
@@ -3960,8 +3960,8 @@
                         "I Wayan Nuarsa"
                     ],
                     "citations_metrics": {
-                        "citation_count": 303,
-                        "date": "2026-11-22",
+                        "citation_count": 305,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 55.73,
                             "percentile_similar_age": 62.96,
@@ -4036,7 +4036,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 124,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 34.06,
                             "percentile_similar_age": 48.57,
@@ -4101,11 +4101,11 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 20,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 12.07,
+                            "percentile": 12.69,
                             "percentile_similar_age": 33.96,
-                            "rank": 285,
+                            "rank": 283,
                             "rank_similar_age": 36,
                             "similar_age_count": 53
                         },
@@ -4166,7 +4166,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 47,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 18.27,
                             "percentile_similar_age": 13.73,
@@ -4251,8 +4251,8 @@
                         "L.G Ferreira"
                     ],
                     "citations_metrics": {
-                        "citation_count": 8835,
-                        "date": "2026-11-22",
+                        "citation_count": 8871,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 99.07,
                             "percentile_similar_age": 100.0,
@@ -4338,8 +4338,8 @@
                         "T MIURA"
                     ],
                     "citations_metrics": {
-                        "citation_count": 2007,
-                        "date": "2026-11-22",
+                        "citation_count": 2019,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 91.95,
                             "percentile_similar_age": 97.14,
@@ -4415,7 +4415,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 9,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 8.36,
                             "percentile_similar_age": 63.89,
@@ -4481,8 +4481,8 @@
                         "D. A. Mortensen"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1394,
-                        "date": "2026-11-22",
+                        "citation_count": 1399,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 87.93,
                             "percentile_similar_age": 68.18,
@@ -4546,8 +4546,8 @@
                         "Jo\u00e3o Camargo Neto"
                     ],
                     "citations_metrics": {
-                        "citation_count": 969,
-                        "date": "2026-11-22",
+                        "citation_count": 975,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 83.28,
                             "percentile_similar_age": 94.29,
@@ -4611,12 +4611,12 @@
                         "Koppolu Laksmi"
                     ],
                     "citations_metrics": {
-                        "citation_count": 136,
-                        "date": "2026-11-22",
+                        "citation_count": 137,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 35.29,
+                            "percentile": 35.6,
                             "percentile_similar_age": 18.6,
-                            "rank": 210,
+                            "rank": 209,
                             "rank_similar_age": 36,
                             "similar_age_count": 43
                         },
@@ -4684,8 +4684,8 @@
                         "Chuanmin Hu"
                     ],
                     "citations_metrics": {
-                        "citation_count": 937,
-                        "date": "2026-11-22",
+                        "citation_count": 942,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 81.11,
                             "percentile_similar_age": 94.74,
@@ -4753,7 +4753,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 152,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 39.01,
                             "percentile_similar_age": 71.05,
@@ -4828,8 +4828,8 @@
                         "Konstantinos Topouzelis"
                     ],
                     "citations_metrics": {
-                        "citation_count": 265,
-                        "date": "2026-11-22",
+                        "citation_count": 266,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 52.32,
                             "percentile_similar_age": 92.11,
@@ -4942,7 +4942,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 43,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 17.03,
                             "percentile_similar_age": 91.67,
@@ -5016,19 +5016,19 @@
                         "Mark N. Merzlyak"
                     ],
                     "citations_metrics": {
-                        "citation_count": 2967,
-                        "date": "2026-11-22",
+                        "citation_count": 2987,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 96.9,
+                            "percentile": 97.83,
                             "percentile_similar_age": 97.87,
-                            "rank": 11,
+                            "rank": 8,
                             "rank_similar_age": 2,
                             "similar_age_count": 47
                         },
                         "within_application_domain": {
-                            "percentile": 96.24,
+                            "percentile": 97.65,
                             "percentile_similar_age": 100.0,
-                            "rank": 9,
+                            "rank": 6,
                             "rank_similar_age": 1,
                             "similar_age_count": 43
                         }
@@ -5087,7 +5087,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 336,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 57.28,
                             "percentile_similar_age": 68.29,
@@ -5155,8 +5155,8 @@
                         "Richard E Walker"
                     ],
                     "citations_metrics": {
-                        "citation_count": 644,
-                        "date": "2026-11-22",
+                        "citation_count": 645,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 74.61,
                             "percentile_similar_age": 66.67,
@@ -5230,7 +5230,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 220,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 49.54,
                             "percentile_similar_age": 60.71,
@@ -5294,7 +5294,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 607,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 72.76,
                             "percentile_similar_age": 30.43,
@@ -5360,7 +5360,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 778,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 76.78,
                             "percentile_similar_age": 58.54,
@@ -5425,12 +5425,12 @@
                         "Mark N. Merzlyak"
                     ],
                     "citations_metrics": {
-                        "citation_count": 689,
-                        "date": "2026-11-22",
+                        "citation_count": 690,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 75.54,
+                            "percentile": 75.23,
                             "percentile_similar_age": 63.83,
-                            "rank": 80,
+                            "rank": 81,
                             "rank_similar_age": 18,
                             "similar_age_count": 47
                         },
@@ -5491,12 +5491,12 @@
                         "Mark N. Merzlyak"
                     ],
                     "citations_metrics": {
-                        "citation_count": 689,
-                        "date": "2026-11-22",
+                        "citation_count": 690,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 75.54,
+                            "percentile": 75.23,
                             "percentile_similar_age": 63.83,
-                            "rank": 81,
+                            "rank": 82,
                             "rank_similar_age": 19,
                             "similar_age_count": 47
                         },
@@ -5559,19 +5559,19 @@
                         "Mark N. Merzlyak"
                     ],
                     "citations_metrics": {
-                        "citation_count": 2967,
-                        "date": "2026-11-22",
+                        "citation_count": 2987,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 96.9,
+                            "percentile": 97.83,
                             "percentile_similar_age": 97.87,
-                            "rank": 12,
+                            "rank": 9,
                             "rank_similar_age": 3,
                             "similar_age_count": 47
                         },
                         "within_application_domain": {
-                            "percentile": 96.24,
+                            "percentile": 97.65,
                             "percentile_similar_age": 100.0,
-                            "rank": 10,
+                            "rank": 7,
                             "rank_similar_age": 2,
                             "similar_age_count": 43
                         }
@@ -5633,7 +5633,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 170,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 43.96,
                             "percentile_similar_age": 42.55,
@@ -5711,19 +5711,19 @@
                         "Mark N. Merzlyak"
                     ],
                     "citations_metrics": {
-                        "citation_count": 2967,
-                        "date": "2026-11-22",
+                        "citation_count": 2987,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 96.9,
+                            "percentile": 97.83,
                             "percentile_similar_age": 97.87,
-                            "rank": 13,
+                            "rank": 10,
                             "rank_similar_age": 4,
                             "similar_age_count": 47
                         },
                         "within_application_domain": {
-                            "percentile": 96.24,
+                            "percentile": 97.65,
                             "percentile_similar_age": 100.0,
-                            "rank": 11,
+                            "rank": 8,
                             "rank_similar_age": 3,
                             "similar_age_count": 43
                         }
@@ -5782,7 +5782,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 336,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 57.28,
                             "percentile_similar_age": 68.29,
@@ -5855,7 +5855,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 170,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 43.96,
                             "percentile_similar_age": 42.55,
@@ -5933,7 +5933,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 170,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 43.96,
                             "percentile_similar_age": 42.55,
@@ -5999,8 +5999,8 @@
                         "Stefano Tarantola"
                     ],
                     "citations_metrics": {
-                        "citation_count": 518,
-                        "date": "2026-11-22",
+                        "citation_count": 519,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 67.18,
                             "percentile_similar_age": 48.98,
@@ -6073,7 +6073,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 170,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 43.96,
                             "percentile_similar_age": 42.55,
@@ -6181,7 +6181,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 2,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 2.17,
                             "percentile_similar_age": 2.44,
@@ -6246,12 +6246,12 @@
                         "H. Xu"
                     ],
                     "citations_metrics": {
-                        "citation_count": 685,
-                        "date": "2026-11-22",
+                        "citation_count": 692,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 74.92,
+                            "percentile": 75.54,
                             "percentile_similar_age": 77.14,
-                            "rank": 82,
+                            "rank": 80,
                             "rank_similar_age": 9,
                             "similar_age_count": 35
                         },
@@ -6309,8 +6309,8 @@
                         "S KAWASHIMA"
                     ],
                     "citations_metrics": {
-                        "citation_count": 311,
-                        "date": "2026-11-22",
+                        "citation_count": 313,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 56.04,
                             "percentile_similar_age": 17.07,
@@ -6414,8 +6414,8 @@
                         "R CRIPPEN"
                     ],
                     "citations_metrics": {
-                        "citation_count": 567,
-                        "date": "2026-11-22",
+                        "citation_count": 569,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 68.11,
                             "percentile_similar_age": 31.25,
@@ -6484,8 +6484,8 @@
                         "Edward James Milton"
                     ],
                     "citations_metrics": {
-                        "citation_count": 710,
-                        "date": "2026-11-22",
+                        "citation_count": 713,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 76.16,
                             "percentile_similar_age": 89.66,
@@ -6553,20 +6553,20 @@
                         "Sha Gao"
                     ],
                     "citations_metrics": {
-                        "citation_count": 8,
-                        "date": "2026-11-22",
+                        "citation_count": 9,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 5.88,
-                            "percentile_similar_age": 41.67,
-                            "rank": 305,
-                            "rank_similar_age": 22,
+                            "percentile": 8.36,
+                            "percentile_similar_age": 63.89,
+                            "rank": 299,
+                            "rank_similar_age": 16,
                             "similar_age_count": 36
                         },
                         "within_application_domain": {
-                            "percentile": 2.82,
-                            "percentile_similar_age": 30.0,
-                            "rank": 208,
-                            "rank_similar_age": 15,
+                            "percentile": 6.1,
+                            "percentile_similar_age": 65.0,
+                            "rank": 203,
+                            "rank_similar_age": 10,
                             "similar_age_count": 20
                         }
                     },
@@ -6627,7 +6627,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 1,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 1.86,
                             "percentile_similar_age": 20.83,
@@ -6689,8 +6689,8 @@
                         "Bisun Datt"
                     ],
                     "citations_metrics": {
-                        "citation_count": 475,
-                        "date": "2026-11-22",
+                        "citation_count": 476,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 65.02,
                             "percentile_similar_age": 60.47,
@@ -6758,8 +6758,8 @@
                         "Berrien Moore"
                     ],
                     "citations_metrics": {
-                        "citation_count": 829,
-                        "date": "2026-11-22",
+                        "citation_count": 831,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 80.5,
                             "percentile_similar_age": 60.78,
@@ -6827,8 +6827,8 @@
                         "Lian-Zhi Huo"
                     ],
                     "citations_metrics": {
-                        "citation_count": 255,
-                        "date": "2026-11-22",
+                        "citation_count": 258,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 52.01,
                             "percentile_similar_age": 88.33,
@@ -6910,7 +6910,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 84,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 26.63,
                             "percentile_similar_age": 37.5,
@@ -6972,8 +6972,8 @@
                         "C Daughtry"
                     ],
                     "citations_metrics": {
-                        "citation_count": 2159,
-                        "date": "2026-11-22",
+                        "citation_count": 2166,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 92.57,
                             "percentile_similar_age": 93.33,
@@ -7040,8 +7040,8 @@
                         "D Haboudane"
                     ],
                     "citations_metrics": {
-                        "citation_count": 2314,
-                        "date": "2026-11-22",
+                        "citation_count": 2319,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 93.81,
                             "percentile_similar_age": 84.31,
@@ -7108,8 +7108,8 @@
                         "D Haboudane"
                     ],
                     "citations_metrics": {
-                        "citation_count": 2314,
-                        "date": "2026-11-22",
+                        "citation_count": 2319,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 93.81,
                             "percentile_similar_age": 84.31,
@@ -7179,8 +7179,8 @@
                         "Wenjiang Huang"
                     ],
                     "citations_metrics": {
-                        "citation_count": 793,
-                        "date": "2026-11-22",
+                        "citation_count": 794,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 78.33,
                             "percentile_similar_age": 88.57,
@@ -7244,8 +7244,8 @@
                         "C Daughtry"
                     ],
                     "citations_metrics": {
-                        "citation_count": 2159,
-                        "date": "2026-11-22",
+                        "citation_count": 2166,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 92.57,
                             "percentile_similar_age": 93.33,
@@ -7315,8 +7315,8 @@
                         "Wenjiang Huang"
                     ],
                     "citations_metrics": {
-                        "citation_count": 793,
-                        "date": "2026-11-22",
+                        "citation_count": 794,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 78.33,
                             "percentile_similar_age": 88.57,
@@ -7387,8 +7387,8 @@
                         "Georg Bareth"
                     ],
                     "citations_metrics": {
-                        "citation_count": 555,
-                        "date": "2026-11-22",
+                        "citation_count": 558,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 67.8,
                             "percentile_similar_age": 76.0,
@@ -7480,8 +7480,8 @@
                         "S. Flasse"
                     ],
                     "citations_metrics": {
-                        "citation_count": 245,
-                        "date": "2026-11-22",
+                        "citation_count": 246,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 50.46,
                             "percentile_similar_age": 29.27,
@@ -7548,7 +7548,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 53,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 21.67,
                             "percentile_similar_age": 20.0,
@@ -7615,7 +7615,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 53,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 21.67,
                             "percentile_similar_age": 20.0,
@@ -7678,7 +7678,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 134,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 34.98,
                             "percentile_similar_age": 4.76,
@@ -7740,8 +7740,8 @@
                         "Hanqiu Xu"
                     ],
                     "citations_metrics": {
-                        "citation_count": 5616,
-                        "date": "2026-11-22",
+                        "citation_count": 5658,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 98.14,
                             "percentile_similar_age": 100.0,
@@ -7814,19 +7814,19 @@
                         "M.R. Larrieu"
                     ],
                     "citations_metrics": {
-                        "citation_count": 366,
-                        "date": "2026-11-22",
+                        "citation_count": 368,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 60.06,
                             "percentile_similar_age": 50.85,
-                            "rank": 131,
+                            "rank": 130,
                             "rank_similar_age": 30,
                             "similar_age_count": 59
                         },
                         "within_application_domain": {
                             "percentile": 45.54,
                             "percentile_similar_age": 43.48,
-                            "rank": 118,
+                            "rank": 117,
                             "rank_similar_age": 27,
                             "similar_age_count": 46
                         }
@@ -7886,7 +7886,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 93,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 29.1,
                             "percentile_similar_age": 48.68,
@@ -7959,8 +7959,8 @@
                         "S. Sorooshian"
                     ],
                     "citations_metrics": {
-                        "citation_count": 2910,
-                        "date": "2026-11-22",
+                        "citation_count": 2924,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 95.98,
                             "percentile_similar_age": 86.67,
@@ -8028,8 +8028,8 @@
                         "S. Sorooshian"
                     ],
                     "citations_metrics": {
-                        "citation_count": 2910,
-                        "date": "2026-11-22",
+                        "citation_count": 2924,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 95.98,
                             "percentile_similar_age": 86.67,
@@ -8092,8 +8092,8 @@
                         "B ROCK"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1057,
-                        "date": "2026-11-22",
+                        "citation_count": 1058,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 84.52,
                             "percentile_similar_age": 80.0,
@@ -8155,8 +8155,8 @@
                         "Jing M. Chen"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1015,
-                        "date": "2026-11-22",
+                        "citation_count": 1016,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 83.9,
                             "percentile_similar_age": 70.21,
@@ -8225,8 +8225,8 @@
                         "Wenjiang Huang"
                     ],
                     "citations_metrics": {
-                        "citation_count": 793,
-                        "date": "2026-11-22",
+                        "citation_count": 794,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 78.33,
                             "percentile_similar_age": 88.57,
@@ -8290,8 +8290,8 @@
                         "P. J. Curran"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1049,
-                        "date": "2026-11-22",
+                        "citation_count": 1056,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 84.21,
                             "percentile_similar_age": 62.75,
@@ -8358,8 +8358,8 @@
                         "D Haboudane"
                     ],
                     "citations_metrics": {
-                        "citation_count": 2314,
-                        "date": "2026-11-22",
+                        "citation_count": 2319,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 93.81,
                             "percentile_similar_age": 84.31,
@@ -8426,8 +8426,8 @@
                         "D Haboudane"
                     ],
                     "citations_metrics": {
-                        "citation_count": 2314,
-                        "date": "2026-11-22",
+                        "citation_count": 2319,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 93.81,
                             "percentile_similar_age": 84.31,
@@ -8493,8 +8493,8 @@
                         "Kazuo Nadaoka"
                     ],
                     "citations_metrics": {
-                        "citation_count": 293,
-                        "date": "2026-11-22",
+                        "citation_count": 296,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 54.49,
                             "percentile_similar_age": 93.42,
@@ -8562,7 +8562,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 97,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 30.96,
                             "percentile_similar_age": 46.43,
@@ -8631,7 +8631,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 87,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 27.24,
                             "percentile_similar_age": 22.22,
@@ -8699,7 +8699,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 89,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 28.79,
                             "percentile_similar_age": 41.18,
@@ -8771,7 +8771,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 89,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 28.79,
                             "percentile_similar_age": 41.18,
@@ -8835,11 +8835,11 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 6,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 5.57,
+                            "percentile": 4.95,
                             "percentile_similar_age": 2.04,
-                            "rank": 307,
+                            "rank": 309,
                             "rank_similar_age": 49,
                             "similar_age_count": 49
                         },
@@ -8887,7 +8887,7 @@
                 "source_companions": [],
                 "source_link": "https://www.usgs.gov/core-science-systems/nli/landsat/landsat-normalized-burn-ratio-2",
                 "source_link_semantic_scholar": null,
-                "source_link_status": "operational",
+                "source_link_status": "down",
                 "source_link_type": "other",
                 "source_metadata": {}
             }
@@ -8928,7 +8928,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 89,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 28.79,
                             "percentile_similar_age": 47.37,
@@ -9001,7 +9001,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 99,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 32.82,
                             "percentile_similar_age": 21.28,
@@ -9074,7 +9074,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 99,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 32.82,
                             "percentile_similar_age": 21.28,
@@ -9147,7 +9147,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 99,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 32.82,
                             "percentile_similar_age": 21.28,
@@ -9216,11 +9216,11 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 137,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 35.6,
                             "percentile_similar_age": 69.81,
-                            "rank": 209,
+                            "rank": 210,
                             "rank_similar_age": 17,
                             "similar_age_count": 53
                         },
@@ -9288,7 +9288,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 10,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 8.98,
                             "percentile_similar_age": 3.33,
@@ -9374,7 +9374,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 79,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 25.08,
                             "percentile_similar_age": 21.05,
@@ -9438,19 +9438,19 @@
                         "John A Gamon"
                     ],
                     "citations_metrics": {
-                        "citation_count": 2969,
-                        "date": "2026-11-22",
+                        "citation_count": 2980,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 97.83,
+                            "percentile": 96.9,
                             "percentile_similar_age": 97.96,
-                            "rank": 10,
+                            "rank": 13,
                             "rank_similar_age": 4,
                             "similar_age_count": 49
                         },
                         "within_application_domain": {
-                            "percentile": 97.65,
+                            "percentile": 96.24,
                             "percentile_similar_age": 97.56,
-                            "rank": 8,
+                            "rank": 11,
                             "rank_similar_age": 4,
                             "similar_age_count": 41
                         }
@@ -9503,8 +9503,8 @@
                         "S. Ni"
                     ],
                     "citations_metrics": {
-                        "citation_count": 2619,
-                        "date": "2026-11-22",
+                        "citation_count": 2641,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 95.36,
                             "percentile_similar_age": 93.22,
@@ -9568,10 +9568,10 @@
                         "Xiaoling Chen"
                     ],
                     "citations_metrics": {
-                        "citation_count": 106,
-                        "date": "2026-11-22",
+                        "citation_count": 107,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 33.44,
+                            "percentile": 33.75,
                             "percentile_similar_age": null,
                             "rank": 216,
                             "rank_similar_age": null,
@@ -9630,8 +9630,8 @@
                         "Deepak R. Mishra"
                     ],
                     "citations_metrics": {
-                        "citation_count": 783,
-                        "date": "2026-11-22",
+                        "citation_count": 789,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 77.09,
                             "percentile_similar_age": 92.59,
@@ -9696,8 +9696,8 @@
                         "Brian Wardlow"
                     ],
                     "citations_metrics": {
-                        "citation_count": 514,
-                        "date": "2026-11-22",
+                        "citation_count": 516,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 66.87,
                             "percentile_similar_age": 78.05,
@@ -9784,7 +9784,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 78,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 24.77,
                             "percentile_similar_age": 34.29,
@@ -9850,7 +9850,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 96,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 30.65,
                             "percentile_similar_age": 26.32,
@@ -9949,12 +9949,12 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 9,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 8.36,
                             "percentile_similar_age": 16.98,
-                            "rank": 299,
-                            "rank_similar_age": 47,
+                            "rank": 300,
+                            "rank_similar_age": 48,
                             "similar_age_count": 53
                         },
                         "within_application_domain": {
@@ -10020,7 +10020,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 345,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 58.82,
                             "percentile_similar_age": 72.73,
@@ -10091,7 +10091,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 345,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 58.82,
                             "percentile_similar_age": 72.73,
@@ -10162,7 +10162,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 345,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 58.82,
                             "percentile_similar_age": 72.73,
@@ -10233,7 +10233,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 345,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 58.82,
                             "percentile_similar_age": 72.73,
@@ -10304,7 +10304,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 345,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 58.82,
                             "percentile_similar_age": 72.73,
@@ -10370,8 +10370,8 @@
                         "Susan L Ustin"
                     ],
                     "citations_metrics": {
-                        "citation_count": 420,
-                        "date": "2026-11-22",
+                        "citation_count": 422,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 60.99,
                             "percentile_similar_age": 40.82,
@@ -10434,8 +10434,8 @@
                         "Steven A Sader"
                     ],
                     "citations_metrics": {
-                        "citation_count": 728,
-                        "date": "2026-11-22",
+                        "citation_count": 734,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 76.47,
                             "percentile_similar_age": 51.02,
@@ -10501,8 +10501,8 @@
                         "Susan L Ustin"
                     ],
                     "citations_metrics": {
-                        "citation_count": 420,
-                        "date": "2026-11-22",
+                        "citation_count": 422,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 60.99,
                             "percentile_similar_age": 40.82,
@@ -10580,8 +10580,8 @@
                         "Kai Zhu"
                     ],
                     "citations_metrics": {
-                        "citation_count": 183,
-                        "date": "2026-11-22",
+                        "citation_count": 184,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 45.51,
                             "percentile_similar_age": 70.59,
@@ -10650,11 +10650,11 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 23,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 13.62,
+                            "percentile": 14.24,
                             "percentile_similar_age": 5.71,
-                            "rank": 280,
+                            "rank": 278,
                             "rank_similar_age": 34,
                             "similar_age_count": 35
                         },
@@ -10714,8 +10714,8 @@
                         "M. Lafaye"
                     ],
                     "citations_metrics": {
-                        "citation_count": 479,
-                        "date": "2026-11-22",
+                        "citation_count": 481,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 65.63,
                             "percentile_similar_age": 75.61,
@@ -10778,8 +10778,8 @@
                         "Mark N. Merzlyak"
                     ],
                     "citations_metrics": {
-                        "citation_count": 816,
-                        "date": "2026-11-22",
+                        "citation_count": 820,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 80.19,
                             "percentile_similar_age": 33.33,
@@ -10850,7 +10850,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 172,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 44.58,
                             "percentile_similar_age": 78.33,
@@ -10914,7 +10914,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 59,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 22.29,
                             "percentile_similar_age": null,
@@ -10979,7 +10979,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 96,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 30.65,
                             "percentile_similar_age": 26.32,
@@ -11046,7 +11046,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 98,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 31.58,
                             "percentile_similar_age": 19.51,
@@ -11114,7 +11114,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 61,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 22.91,
                             "percentile_similar_age": 11.11,
@@ -11186,7 +11186,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 49,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 19.5,
                             "percentile_similar_age": 30.26,
@@ -11255,7 +11255,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 49,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 19.5,
                             "percentile_similar_age": 8.47,
@@ -11322,7 +11322,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 98,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 31.58,
                             "percentile_similar_age": 19.51,
@@ -11388,7 +11388,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 84,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 26.63,
                             "percentile_similar_age": 28.0,
@@ -11455,8 +11455,8 @@
                         "M. Lafaye"
                     ],
                     "citations_metrics": {
-                        "citation_count": 479,
-                        "date": "2026-11-22",
+                        "citation_count": 481,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 65.63,
                             "percentile_similar_age": 75.61,
@@ -11544,18 +11544,18 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 20,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 12.07,
+                            "percentile": 12.69,
                             "percentile_similar_age": 33.96,
-                            "rank": 286,
+                            "rank": 284,
                             "rank_similar_age": 37,
                             "similar_age_count": 53
                         },
                         "within_application_domain": {
-                            "percentile": 9.86,
+                            "percentile": 10.8,
                             "percentile_similar_age": 42.42,
-                            "rank": 193,
+                            "rank": 191,
                             "rank_similar_age": 20,
                             "similar_age_count": 33
                         }
@@ -11635,7 +11635,7 @@
                     "corpus_id": 133358670,
                     "paper_id": "fb2f60fe0fe2874e5cbf927a2556d719c32eac29"
                 },
-                "source_link_status": "operational",
+                "source_link_status": "down",
                 "source_link_type": "other",
                 "source_metadata": {
                     "authors": [
@@ -11645,8 +11645,8 @@
                         "D. Deering"
                     ],
                     "citations_metrics": {
-                        "citation_count": 10651,
-                        "date": "2026-11-22",
+                        "citation_count": 10705,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 100.0,
                             "percentile_similar_age": 100.0,
@@ -11743,18 +11743,18 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 20,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 12.07,
+                            "percentile": 12.69,
                             "percentile_similar_age": 33.96,
-                            "rank": 287,
+                            "rank": 285,
                             "rank_similar_age": 38,
                             "similar_age_count": 53
                         },
                         "within_application_domain": {
-                            "percentile": 9.86,
+                            "percentile": 10.8,
                             "percentile_similar_age": 42.42,
-                            "rank": 194,
+                            "rank": 192,
                             "rank_similar_age": 21,
                             "similar_age_count": 33
                         }
@@ -11809,8 +11809,8 @@
                         "Mark N. Merzlyak"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1273,
-                        "date": "2026-11-22",
+                        "citation_count": 1277,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 87.62,
                             "percentile_similar_age": 66.67,
@@ -11879,7 +11879,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 12,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 9.29,
                             "percentile_similar_age": 4.0,
@@ -11945,19 +11945,19 @@
                         "M.R. Larrieu"
                     ],
                     "citations_metrics": {
-                        "citation_count": 366,
-                        "date": "2026-11-22",
+                        "citation_count": 368,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 60.06,
                             "percentile_similar_age": 50.85,
-                            "rank": 132,
+                            "rank": 131,
                             "rank_similar_age": 31,
                             "similar_age_count": 59
                         },
                         "within_application_domain": {
                             "percentile": 45.54,
                             "percentile_similar_age": 43.48,
-                            "rank": 119,
+                            "rank": 118,
                             "rank_similar_age": 28,
                             "similar_age_count": 46
                         }
@@ -12019,7 +12019,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 161,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 40.87,
                             "percentile_similar_age": 36.59,
@@ -12081,8 +12081,8 @@
                         "S. K. McFEETERS"
                     ],
                     "citations_metrics": {
-                        "citation_count": 7111,
-                        "date": "2026-11-22",
+                        "citation_count": 7156,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 98.76,
                             "percentile_similar_age": 100.0,
@@ -12155,7 +12155,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 49,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 19.5,
                             "percentile_similar_age": 30.26,
@@ -12219,19 +12219,19 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 196,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 47.37,
                             "percentile_similar_age": 68.42,
-                            "rank": 171,
-                            "rank_similar_age": 13,
+                            "rank": 172,
+                            "rank_similar_age": 14,
                             "similar_age_count": 38
                         },
                         "within_application_domain": {
                             "percentile": 33.33,
                             "percentile_similar_age": 64.29,
-                            "rank": 143,
-                            "rank_similar_age": 6,
+                            "rank": 144,
+                            "rank_similar_age": 7,
                             "similar_age_count": 14
                         }
                     },
@@ -12280,8 +12280,8 @@
                         "Compton J. Tucker"
                     ],
                     "citations_metrics": {
-                        "citation_count": 10158,
-                        "date": "2026-11-22",
+                        "citation_count": 10202,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 99.38,
                             "percentile_similar_age": 100.0,
@@ -12349,7 +12349,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 61,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 22.91,
                             "percentile_similar_age": 11.11,
@@ -12412,8 +12412,8 @@
                         "Joseph A. Berry"
                     ],
                     "citations_metrics": {
-                        "citation_count": 979,
-                        "date": "2026-11-22",
+                        "citation_count": 985,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 83.59,
                             "percentile_similar_age": 100.0,
@@ -12499,7 +12499,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 81,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 26.01,
                             "percentile_similar_age": 53.33,
@@ -12578,7 +12578,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 182,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 45.2,
                             "percentile_similar_age": 83.02,
@@ -12641,7 +12641,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 373,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 60.37,
                             "percentile_similar_age": 6.67,
@@ -12705,8 +12705,8 @@
                         "John J. Qu"
                     ],
                     "citations_metrics": {
-                        "citation_count": 449,
-                        "date": "2026-11-22",
+                        "citation_count": 451,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 61.61,
                             "percentile_similar_age": 70.73,
@@ -12772,8 +12772,8 @@
                         "C.B. Field"
                     ],
                     "citations_metrics": {
-                        "citation_count": 871,
-                        "date": "2026-11-22",
+                        "citation_count": 874,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 80.8,
                             "percentile_similar_age": 36.67,
@@ -12840,7 +12840,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 52,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 21.05,
                             "percentile_similar_age": 35.53,
@@ -12907,7 +12907,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 52,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 21.05,
                             "percentile_similar_age": 35.53,
@@ -12974,8 +12974,8 @@
                         "Lian-Zhi Huo"
                     ],
                     "citations_metrics": {
-                        "citation_count": 255,
-                        "date": "2026-11-22",
+                        "citation_count": 258,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 52.01,
                             "percentile_similar_age": 88.33,
@@ -13045,12 +13045,12 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 151,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 38.7,
                             "percentile_similar_age": 65.71,
-                            "rank": 199,
-                            "rank_similar_age": 25,
+                            "rank": 205,
+                            "rank_similar_age": 31,
                             "similar_age_count": 70
                         },
                         "within_application_domain": {
@@ -13114,12 +13114,12 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 151,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 38.7,
                             "percentile_similar_age": 65.71,
-                            "rank": 200,
-                            "rank_similar_age": 26,
+                            "rank": 206,
+                            "rank_similar_age": 32,
                             "similar_age_count": 70
                         },
                         "within_application_domain": {
@@ -13183,12 +13183,12 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 151,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 38.7,
                             "percentile_similar_age": 65.71,
-                            "rank": 201,
-                            "rank_similar_age": 27,
+                            "rank": 207,
+                            "rank_similar_age": 33,
                             "similar_age_count": 70
                         },
                         "within_application_domain": {
@@ -13250,17 +13250,17 @@
                         "S. Hook"
                     ],
                     "citations_metrics": {
-                        "citation_count": 88,
-                        "date": "2026-11-22",
+                        "citation_count": 89,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 27.86,
+                            "percentile": 28.79,
                             "percentile_similar_age": 30.77,
                             "rank": 234,
                             "rank_similar_age": 19,
                             "similar_age_count": 26
                         },
                         "within_application_domain": {
-                            "percentile": 33.33,
+                            "percentile": 38.89,
                             "percentile_similar_age": 100.0,
                             "rank": 13,
                             "rank_similar_age": 1,
@@ -13319,17 +13319,17 @@
                         "S. Hook"
                     ],
                     "citations_metrics": {
-                        "citation_count": 88,
-                        "date": "2026-11-22",
+                        "citation_count": 89,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 27.86,
+                            "percentile": 28.79,
                             "percentile_similar_age": 30.77,
                             "rank": 235,
                             "rank_similar_age": 20,
                             "similar_age_count": 26
                         },
                         "within_application_domain": {
-                            "percentile": 33.33,
+                            "percentile": 38.89,
                             "percentile_similar_age": 100.0,
                             "rank": 14,
                             "rank_similar_age": 2,
@@ -13426,7 +13426,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 170,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 43.96,
                             "percentile_similar_age": 42.55,
@@ -13500,7 +13500,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 170,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 43.96,
                             "percentile_similar_age": 42.55,
@@ -13574,7 +13574,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 170,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 43.96,
                             "percentile_similar_age": 42.55,
@@ -13671,8 +13671,8 @@
                         "P. D\u2019Alessio"
                     ],
                     "citations_metrics": {
-                        "citation_count": 297,
-                        "date": "2026-11-22",
+                        "citation_count": 298,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 54.8,
                             "percentile_similar_age": 37.14,
@@ -13746,8 +13746,8 @@
                         "G. A. Blackburn"
                     ],
                     "citations_metrics": {
-                        "citation_count": 571,
-                        "date": "2026-11-22",
+                        "citation_count": 572,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 71.83,
                             "percentile_similar_age": 73.17,
@@ -13821,8 +13821,8 @@
                         "G. A. Blackburn"
                     ],
                     "citations_metrics": {
-                        "citation_count": 571,
-                        "date": "2026-11-22",
+                        "citation_count": 572,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 71.83,
                             "percentile_similar_age": 73.17,
@@ -13896,8 +13896,8 @@
                         "G. A. Blackburn"
                     ],
                     "citations_metrics": {
-                        "citation_count": 571,
-                        "date": "2026-11-22",
+                        "citation_count": 572,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 71.83,
                             "percentile_similar_age": 73.17,
@@ -13971,8 +13971,8 @@
                         "G. A. Blackburn"
                     ],
                     "citations_metrics": {
-                        "citation_count": 571,
-                        "date": "2026-11-22",
+                        "citation_count": 572,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 71.83,
                             "percentile_similar_age": 73.17,
@@ -14046,8 +14046,8 @@
                         "G. A. Blackburn"
                     ],
                     "citations_metrics": {
-                        "citation_count": 571,
-                        "date": "2026-11-22",
+                        "citation_count": 572,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 71.83,
                             "percentile_similar_age": 73.17,
@@ -14121,8 +14121,8 @@
                         "G. A. Blackburn"
                     ],
                     "citations_metrics": {
-                        "citation_count": 571,
-                        "date": "2026-11-22",
+                        "citation_count": 572,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 71.83,
                             "percentile_similar_age": 73.17,
@@ -14186,8 +14186,8 @@
                         "Fr\u00e9d\u00e9ric Baret"
                     ],
                     "citations_metrics": {
-                        "citation_count": 2568,
-                        "date": "2026-11-22",
+                        "citation_count": 2586,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 95.05,
                             "percentile_similar_age": 87.23,
@@ -14257,11 +14257,11 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 28,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 13.93,
+                            "percentile": 14.55,
                             "percentile_similar_age": 25.0,
-                            "rank": 279,
+                            "rank": 277,
                             "rank_similar_age": 46,
                             "similar_age_count": 60
                         },
@@ -14323,8 +14323,8 @@
                         "Diofantos Hadjimitsis"
                     ],
                     "citations_metrics": {
-                        "citation_count": 163,
-                        "date": "2026-11-22",
+                        "citation_count": 164,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 41.8,
                             "percentile_similar_age": 75.0,
@@ -14390,7 +14390,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 67,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 23.53,
                             "percentile_similar_age": 28.57,
@@ -14456,8 +14456,8 @@
                         "C.B. Field"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1931,
-                        "date": "2026-11-22",
+                        "citation_count": 1937,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 89.78,
                             "percentile_similar_age": 91.3,
@@ -14523,8 +14523,8 @@
                         "C.B. Field"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1931,
-                        "date": "2026-11-22",
+                        "citation_count": 1937,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 89.78,
                             "percentile_similar_age": 91.3,
@@ -14593,7 +14593,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 218,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 49.23,
                             "percentile_similar_age": 57.69,
@@ -14663,7 +14663,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 218,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 49.23,
                             "percentile_similar_age": 57.69,
@@ -14737,8 +14737,8 @@
                         "G. A. Blackburn"
                     ],
                     "citations_metrics": {
-                        "citation_count": 571,
-                        "date": "2026-11-22",
+                        "citation_count": 572,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 71.83,
                             "percentile_similar_age": 73.17,
@@ -14812,8 +14812,8 @@
                         "G. A. Blackburn"
                     ],
                     "citations_metrics": {
-                        "citation_count": 571,
-                        "date": "2026-11-22",
+                        "citation_count": 572,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 71.83,
                             "percentile_similar_age": 73.17,
@@ -14887,8 +14887,8 @@
                         "G. A. Blackburn"
                     ],
                     "citations_metrics": {
-                        "citation_count": 571,
-                        "date": "2026-11-22",
+                        "citation_count": 572,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 71.83,
                             "percentile_similar_age": 73.17,
@@ -14954,8 +14954,8 @@
                         "Victor YU. Rakitin"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1166,
-                        "date": "2026-11-22",
+                        "citation_count": 1171,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 85.14,
                             "percentile_similar_age": 93.02,
@@ -15029,8 +15029,8 @@
                         "G. A. Blackburn"
                     ],
                     "citations_metrics": {
-                        "citation_count": 571,
-                        "date": "2026-11-22",
+                        "citation_count": 572,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 71.83,
                             "percentile_similar_age": 73.17,
@@ -15104,8 +15104,8 @@
                         "G. A. Blackburn"
                     ],
                     "citations_metrics": {
-                        "citation_count": 571,
-                        "date": "2026-11-22",
+                        "citation_count": 572,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 71.83,
                             "percentile_similar_age": 73.17,
@@ -15179,8 +15179,8 @@
                         "G. A. Blackburn"
                     ],
                     "citations_metrics": {
-                        "citation_count": 571,
-                        "date": "2026-11-22",
+                        "citation_count": 572,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 71.83,
                             "percentile_similar_age": 73.17,
@@ -15247,7 +15247,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 10,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 8.98,
                             "percentile_similar_age": 4.88,
@@ -15313,7 +15313,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 642,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 73.68,
                             "percentile_similar_age": 43.48,
@@ -15382,7 +15382,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 642,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 73.68,
                             "percentile_similar_age": 43.48,
@@ -15450,7 +15450,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 642,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 73.68,
                             "percentile_similar_age": 43.48,
@@ -15518,8 +15518,8 @@
                         "Richard E Walker"
                     ],
                     "citations_metrics": {
-                        "citation_count": 644,
-                        "date": "2026-11-22",
+                        "citation_count": 645,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 74.61,
                             "percentile_similar_age": 66.67,
@@ -15584,8 +15584,8 @@
                         "Fran\u00e7ois-Marie Breon"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1253,
-                        "date": "2026-11-22",
+                        "citation_count": 1255,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 86.38,
                             "percentile_similar_age": 45.45,
@@ -15653,12 +15653,12 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 163,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 41.8,
-                            "percentile_similar_age": 75.0,
-                            "rank": 190,
-                            "rank_similar_age": 16,
+                            "percentile": 41.18,
+                            "percentile_similar_age": 71.43,
+                            "rank": 191,
+                            "rank_similar_age": 17,
                             "similar_age_count": 56
                         },
                         "within_application_domain": {
@@ -15720,8 +15720,8 @@
                         "Mark N. Merzlyak"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1273,
-                        "date": "2026-11-22",
+                        "citation_count": 1277,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 87.62,
                             "percentile_similar_age": 66.67,
@@ -15796,7 +15796,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 214,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 48.61,
                             "percentile_similar_age": 44.44,
@@ -15868,8 +15868,8 @@
                         "Georg Bareth"
                     ],
                     "citations_metrics": {
-                        "citation_count": 555,
-                        "date": "2026-11-22",
+                        "citation_count": 558,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 67.8,
                             "percentile_similar_age": 76.0,
@@ -15935,19 +15935,19 @@
                         "S. Khairunniza-Bejo"
                     ],
                     "citations_metrics": {
-                        "citation_count": 96,
-                        "date": "2026-11-22",
+                        "citation_count": 95,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 30.65,
+                            "percentile": 30.03,
                             "percentile_similar_age": 39.29,
-                            "rank": 227,
+                            "rank": 229,
                             "rank_similar_age": 18,
                             "similar_age_count": 28
                         },
                         "within_application_domain": {
                             "percentile": 22.07,
                             "percentile_similar_age": 9.09,
-                            "rank": 167,
+                            "rank": 169,
                             "rank_similar_age": 11,
                             "similar_age_count": 11
                         }
@@ -16002,7 +16002,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 49,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 19.5,
                             "percentile_similar_age": 12.5,
@@ -16066,8 +16066,8 @@
                         "Richard Escadafal"
                     ],
                     "citations_metrics": {
-                        "citation_count": 187,
-                        "date": "2026-11-22",
+                        "citation_count": 188,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 46.44,
                             "percentile_similar_age": 14.63,
@@ -16134,13 +16134,13 @@
                         "Diofantos Hadjimitsis"
                     ],
                     "citations_metrics": {
-                        "citation_count": 163,
-                        "date": "2026-11-22",
+                        "citation_count": 164,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 41.8,
                             "percentile_similar_age": 75.0,
-                            "rank": 191,
-                            "rank_similar_age": 22,
+                            "rank": 190,
+                            "rank_similar_age": 21,
                             "similar_age_count": 76
                         },
                         "within_application_domain": {
@@ -16199,11 +16199,11 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 585,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 72.45,
+                            "percentile": 72.14,
                             "percentile_similar_age": 50.0,
-                            "rank": 90,
+                            "rank": 91,
                             "rank_similar_age": 2,
                             "similar_age_count": 2
                         },
@@ -16299,18 +16299,18 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 20,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 12.07,
+                            "percentile": 12.69,
                             "percentile_similar_age": 33.96,
-                            "rank": 288,
+                            "rank": 286,
                             "rank_similar_age": 39,
                             "similar_age_count": 53
                         },
                         "within_application_domain": {
-                            "percentile": 9.86,
+                            "percentile": 10.8,
                             "percentile_similar_age": 42.42,
-                            "rank": 195,
+                            "rank": 193,
                             "rank_similar_age": 22,
                             "similar_age_count": 33
                         }
@@ -16408,7 +16408,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 4,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 4.33,
                             "percentile_similar_age": 50.0,
@@ -16476,8 +16476,8 @@
                         "Edward James Milton"
                     ],
                     "citations_metrics": {
-                        "citation_count": 710,
-                        "date": "2026-11-22",
+                        "citation_count": 713,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 76.16,
                             "percentile_similar_age": 89.66,
@@ -16548,7 +16548,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 129,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 34.37,
                             "percentile_similar_age": 60.0,
@@ -16613,7 +16613,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 42,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 16.72,
                             "percentile_similar_age": 9.3,
@@ -16685,8 +16685,8 @@
                         "Bisun Datt"
                     ],
                     "citations_metrics": {
-                        "citation_count": 473,
-                        "date": "2026-11-22",
+                        "citation_count": 475,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 64.71,
                             "percentile_similar_age": 41.46,
@@ -16758,8 +16758,8 @@
                         "Bisun Datt"
                     ],
                     "citations_metrics": {
-                        "citation_count": 473,
-                        "date": "2026-11-22",
+                        "citation_count": 475,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 64.71,
                             "percentile_similar_age": 41.46,
@@ -16831,8 +16831,8 @@
                         "Bisun Datt"
                     ],
                     "citations_metrics": {
-                        "citation_count": 473,
-                        "date": "2026-11-22",
+                        "citation_count": 475,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 64.71,
                             "percentile_similar_age": 41.46,
@@ -16904,8 +16904,8 @@
                         "Bisun Datt"
                     ],
                     "citations_metrics": {
-                        "citation_count": 473,
-                        "date": "2026-11-22",
+                        "citation_count": 475,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 64.71,
                             "percentile_similar_age": 41.46,
@@ -16978,8 +16978,8 @@
                         "Bisun Datt"
                     ],
                     "citations_metrics": {
-                        "citation_count": 473,
-                        "date": "2026-11-22",
+                        "citation_count": 475,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 64.71,
                             "percentile_similar_age": 41.46,
@@ -17068,8 +17068,8 @@
                         "D. Tanre"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1202,
-                        "date": "2026-11-22",
+                        "citation_count": 1205,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 85.76,
                             "percentile_similar_age": 60.87,
@@ -17145,8 +17145,8 @@
                         "A.R Huete"
                     ],
                     "citations_metrics": {
-                        "citation_count": 6652,
-                        "date": "2026-11-22",
+                        "citation_count": 6683,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 98.45,
                             "percentile_similar_age": 100.0,
@@ -17219,8 +17219,8 @@
                         "G. GUYOT"
                     ],
                     "citations_metrics": {
-                        "citation_count": 315,
-                        "date": "2026-11-22",
+                        "citation_count": 316,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 56.35,
                             "percentile_similar_age": 25.0,
@@ -17320,18 +17320,18 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 20,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 12.07,
+                            "percentile": 12.69,
                             "percentile_similar_age": 33.96,
-                            "rank": 289,
+                            "rank": 287,
                             "rank_similar_age": 40,
                             "similar_age_count": 53
                         },
                         "within_application_domain": {
-                            "percentile": 9.86,
+                            "percentile": 10.8,
                             "percentile_similar_age": 42.42,
-                            "rank": 196,
+                            "rank": 194,
                             "rank_similar_age": 23,
                             "similar_age_count": 33
                         }
@@ -17392,19 +17392,19 @@
                         "M.R. Larrieu"
                     ],
                     "citations_metrics": {
-                        "citation_count": 366,
-                        "date": "2026-11-22",
+                        "citation_count": 368,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 60.06,
                             "percentile_similar_age": 50.85,
-                            "rank": 133,
+                            "rank": 132,
                             "rank_similar_age": 32,
                             "similar_age_count": 59
                         },
                         "within_application_domain": {
                             "percentile": 45.54,
                             "percentile_similar_age": 43.48,
-                            "rank": 120,
+                            "rank": 119,
                             "rank_similar_age": 29,
                             "similar_age_count": 46
                         }
@@ -17471,7 +17471,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 161,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 40.87,
                             "percentile_similar_age": 36.59,
@@ -17543,11 +17543,11 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 38,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 15.17,
+                            "percentile": 15.79,
                             "percentile_similar_age": 88.89,
-                            "rank": 275,
+                            "rank": 273,
                             "rank_similar_age": 5,
                             "similar_age_count": 36
                         },
@@ -17615,8 +17615,8 @@
                         "Xiaoqin Wang"
                     ],
                     "citations_metrics": {
-                        "citation_count": 45,
-                        "date": "2026-11-22",
+                        "citation_count": 46,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 17.96,
                             "percentile_similar_age": 18.57,
@@ -17687,8 +17687,8 @@
                         "S. Miyatake"
                     ],
                     "citations_metrics": {
-                        "citation_count": 496,
-                        "date": "2026-11-22",
+                        "citation_count": 504,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 66.56,
                             "percentile_similar_age": 46.94,
@@ -17826,18 +17826,18 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 16,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 9.91,
+                            "percentile": 10.22,
                             "percentile_similar_age": 1.79,
-                            "rank": 292,
+                            "rank": 291,
                             "rank_similar_age": 56,
                             "similar_age_count": 56
                         },
                         "within_application_domain": {
-                            "percentile": 7.04,
+                            "percentile": 7.98,
                             "percentile_similar_age": 3.85,
-                            "rank": 199,
+                            "rank": 197,
                             "rank_similar_age": 26,
                             "similar_age_count": 26
                         }
@@ -17914,18 +17914,18 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 20,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 12.07,
+                            "percentile": 12.69,
                             "percentile_similar_age": 33.96,
-                            "rank": 290,
+                            "rank": 288,
                             "rank_similar_age": 41,
                             "similar_age_count": 53
                         },
                         "within_application_domain": {
-                            "percentile": 9.86,
+                            "percentile": 10.8,
                             "percentile_similar_age": 42.42,
-                            "rank": 197,
+                            "rank": 195,
                             "rank_similar_age": 24,
                             "similar_age_count": 33
                         }
@@ -17975,8 +17975,8 @@
                         "Carl F. Jordan"
                     ],
                     "citations_metrics": {
-                        "citation_count": 2324,
-                        "date": "2026-11-22",
+                        "citation_count": 2334,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 94.12,
                             "percentile_similar_age": 100.0,
@@ -18040,7 +18040,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 441,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 61.3,
                             "percentile_similar_age": 16.67,
@@ -18107,8 +18107,8 @@
                         "Mark N. Merzlyak"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1273,
-                        "date": "2026-11-22",
+                        "citation_count": 1277,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 87.62,
                             "percentile_similar_age": 66.67,
@@ -18175,8 +18175,8 @@
                         "Mark N. Merzlyak"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1273,
-                        "date": "2026-11-22",
+                        "citation_count": 1277,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 87.62,
                             "percentile_similar_age": 66.67,
@@ -18245,12 +18245,12 @@
                         "Diofantos G. Hadjimitsis"
                     ],
                     "citations_metrics": {
-                        "citation_count": 6,
-                        "date": "2026-11-22",
+                        "citation_count": 7,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 5.57,
                             "percentile_similar_age": 58.33,
-                            "rank": 308,
+                            "rank": 306,
                             "rank_similar_age": 11,
                             "similar_age_count": 24
                         },
@@ -18315,12 +18315,12 @@
                         "Diofantos G. Hadjimitsis"
                     ],
                     "citations_metrics": {
-                        "citation_count": 6,
-                        "date": "2026-11-22",
+                        "citation_count": 7,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 5.57,
                             "percentile_similar_age": 58.33,
-                            "rank": 309,
+                            "rank": 307,
                             "rank_similar_age": 12,
                             "similar_age_count": 24
                         },
@@ -18436,18 +18436,18 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 20,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 12.07,
+                            "percentile": 12.69,
                             "percentile_similar_age": 33.96,
-                            "rank": 291,
+                            "rank": 289,
                             "rank_similar_age": 42,
                             "similar_age_count": 53
                         },
                         "within_application_domain": {
-                            "percentile": 9.86,
+                            "percentile": 10.8,
                             "percentile_similar_age": 42.42,
-                            "rank": 198,
+                            "rank": 196,
                             "rank_similar_age": 25,
                             "similar_age_count": 33
                         }
@@ -18502,7 +18502,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 0,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 0.62,
                             "percentile_similar_age": 4.17,
@@ -18568,10 +18568,10 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 45,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 17.96,
-                            "percentile_similar_age": 18.57,
+                            "percentile": 17.65,
+                            "percentile_similar_age": 17.14,
                             "rank": 267,
                             "rank_similar_age": 59,
                             "similar_age_count": 70
@@ -18682,7 +18682,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 130,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 34.67,
                             "percentile_similar_age": 51.43,
@@ -18751,8 +18751,8 @@
                         "Louise Dextraze"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1759,
-                        "date": "2026-11-22",
+                        "citation_count": 1763,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 89.16,
                             "percentile_similar_age": 65.31,
@@ -18822,8 +18822,8 @@
                         "Louise Dextraze"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1759,
-                        "date": "2026-11-22",
+                        "citation_count": 1763,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 89.16,
                             "percentile_similar_age": 65.31,
@@ -18893,8 +18893,8 @@
                         "Wenjiang Huang"
                     ],
                     "citations_metrics": {
-                        "citation_count": 793,
-                        "date": "2026-11-22",
+                        "citation_count": 794,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 78.33,
                             "percentile_similar_age": 88.57,
@@ -18960,19 +18960,19 @@
                         "Philippe Vigneault"
                     ],
                     "citations_metrics": {
-                        "citation_count": 301,
-                        "date": "2026-11-22",
+                        "citation_count": 302,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 55.11,
+                            "percentile": 55.42,
                             "percentile_similar_age": 40.0,
-                            "rank": 146,
+                            "rank": 145,
                             "rank_similar_age": 22,
                             "similar_age_count": 35
                         },
                         "within_application_domain": {
-                            "percentile": 40.85,
+                            "percentile": 41.31,
                             "percentile_similar_age": 31.25,
-                            "rank": 127,
+                            "rank": 126,
                             "rank_similar_age": 12,
                             "similar_age_count": 16
                         }
@@ -19026,7 +19026,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 78,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 24.77,
                             "percentile_similar_age": null,
@@ -19092,19 +19092,19 @@
                         "Bakhyt Akhmedov"
                     ],
                     "citations_metrics": {
-                        "citation_count": 302,
-                        "date": "2026-11-22",
+                        "citation_count": 301,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 55.42,
+                            "percentile": 55.11,
                             "percentile_similar_age": 72.41,
-                            "rank": 145,
+                            "rank": 146,
                             "rank_similar_age": 9,
                             "similar_age_count": 29
                         },
                         "within_application_domain": {
-                            "percentile": 41.31,
+                            "percentile": 40.85,
                             "percentile_similar_age": 66.67,
-                            "rank": 126,
+                            "rank": 127,
                             "rank_similar_age": 5,
                             "similar_age_count": 12
                         }
@@ -19168,7 +19168,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 961,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 82.97,
                             "percentile_similar_age": 100.0,
@@ -19244,7 +19244,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 961,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 82.97,
                             "percentile_similar_age": 100.0,
@@ -19320,7 +19320,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 961,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 82.97,
                             "percentile_similar_age": 100.0,
@@ -19396,7 +19396,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 961,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 82.97,
                             "percentile_similar_age": 100.0,
@@ -19472,7 +19472,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 961,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 82.97,
                             "percentile_similar_age": 100.0,
@@ -19548,7 +19548,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 961,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 82.97,
                             "percentile_similar_age": 100.0,
@@ -19617,7 +19617,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 44,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 17.34,
                             "percentile_similar_age": 25.0,
@@ -19697,7 +19697,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 157,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 39.94,
                             "percentile_similar_age": null,
@@ -19767,7 +19767,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 67,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 23.53,
                             "percentile_similar_age": 31.43,
@@ -19827,7 +19827,7 @@
                     "corpus_id": 133358670,
                     "paper_id": "fb2f60fe0fe2874e5cbf927a2556d719c32eac29"
                 },
-                "source_link_status": "operational",
+                "source_link_status": "down",
                 "source_link_type": "other",
                 "source_metadata": {
                     "authors": [
@@ -19837,8 +19837,8 @@
                         "D. Deering"
                     ],
                     "citations_metrics": {
-                        "citation_count": 10651,
-                        "date": "2026-11-22",
+                        "citation_count": 10705,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 100.0,
                             "percentile_similar_age": 100.0,
@@ -19907,12 +19907,12 @@
                         "Mengfei Sun"
                     ],
                     "citations_metrics": {
-                        "citation_count": 16,
-                        "date": "2026-11-22",
+                        "citation_count": 17,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 9.91,
+                            "percentile": 10.53,
                             "percentile_similar_age": 20.75,
-                            "rank": 293,
+                            "rank": 290,
                             "rank_similar_age": 43,
                             "similar_age_count": 53
                         },
@@ -19972,8 +19972,8 @@
                         "E Leblanc"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1510,
-                        "date": "2026-11-22",
+                        "citation_count": 1513,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 88.24,
                             "percentile_similar_age": 63.41,
@@ -20075,8 +20075,8 @@
                         "Bisun Datt"
                     ],
                     "citations_metrics": {
-                        "citation_count": 473,
-                        "date": "2026-11-22",
+                        "citation_count": 475,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 64.71,
                             "percentile_similar_age": 41.46,
@@ -20148,8 +20148,8 @@
                         "Bisun Datt"
                     ],
                     "citations_metrics": {
-                        "citation_count": 473,
-                        "date": "2026-11-22",
+                        "citation_count": 475,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 64.71,
                             "percentile_similar_age": 41.46,
@@ -20221,8 +20221,8 @@
                         "Bisun Datt"
                     ],
                     "citations_metrics": {
-                        "citation_count": 473,
-                        "date": "2026-11-22",
+                        "citation_count": 475,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 64.71,
                             "percentile_similar_age": 41.46,
@@ -20294,8 +20294,8 @@
                         "Bisun Datt"
                     ],
                     "citations_metrics": {
-                        "citation_count": 473,
-                        "date": "2026-11-22",
+                        "citation_count": 475,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 64.71,
                             "percentile_similar_age": 41.46,
@@ -20368,8 +20368,8 @@
                         "Bisun Datt"
                     ],
                     "citations_metrics": {
-                        "citation_count": 473,
-                        "date": "2026-11-22",
+                        "citation_count": 475,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 64.71,
                             "percentile_similar_age": 41.46,
@@ -20439,8 +20439,8 @@
                         "Don Rundquist"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1972,
-                        "date": "2026-11-22",
+                        "citation_count": 1981,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 91.02,
                             "percentile_similar_age": 73.47,
@@ -20510,8 +20510,8 @@
                         "Don Rundquist"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1972,
-                        "date": "2026-11-22",
+                        "citation_count": 1981,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 91.02,
                             "percentile_similar_age": 73.47,
@@ -20947,18 +20947,18 @@
                         "Shoba Periasamy"
                     ],
                     "citations_metrics": {
-                        "citation_count": 194,
-                        "date": "2026-11-22",
+                        "citation_count": 196,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 47.06,
-                            "percentile_similar_age": 80.36,
+                            "percentile": 47.37,
+                            "percentile_similar_age": 82.14,
                             "rank": 173,
                             "rank_similar_age": 13,
                             "similar_age_count": 56
                         },
                         "within_application_domain": {
-                            "percentile": 32.86,
-                            "percentile_similar_age": 73.08,
+                            "percentile": 33.33,
+                            "percentile_similar_age": 76.92,
                             "rank": 145,
                             "rank_similar_age": 9,
                             "similar_age_count": 26
@@ -21019,8 +21019,8 @@
                         "Mustafa Ustuner"
                     ],
                     "citations_metrics": {
-                        "citation_count": 246,
-                        "date": "2026-11-22",
+                        "citation_count": 247,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 51.39,
                             "percentile_similar_age": 85.71,
@@ -21092,18 +21092,18 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 22,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 13.31,
+                            "percentile": 13.93,
                             "percentile_similar_age": 23.33,
-                            "rank": 281,
+                            "rank": 279,
                             "rank_similar_age": 47,
                             "similar_age_count": 60
                         },
                         "within_application_domain": {
-                            "percentile": 11.74,
+                            "percentile": 12.68,
                             "percentile_similar_age": 28.57,
-                            "rank": 189,
+                            "rank": 187,
                             "rank_similar_age": 26,
                             "similar_age_count": 35
                         }
@@ -21162,18 +21162,18 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 22,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 13.31,
+                            "percentile": 13.93,
                             "percentile_similar_age": 23.33,
-                            "rank": 282,
+                            "rank": 280,
                             "rank_similar_age": 48,
                             "similar_age_count": 60
                         },
                         "within_application_domain": {
-                            "percentile": 11.74,
+                            "percentile": 12.68,
                             "percentile_similar_age": 28.57,
-                            "rank": 190,
+                            "rank": 188,
                             "rank_similar_age": 27,
                             "similar_age_count": 35
                         }
@@ -21232,7 +21232,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 99,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 32.82,
                             "percentile_similar_age": 21.28,
@@ -21301,8 +21301,8 @@
                         "Don Rundquist"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1972,
-                        "date": "2026-11-22",
+                        "citation_count": 1981,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 91.02,
                             "percentile_similar_age": 73.47,
@@ -21368,7 +21368,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 52,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 21.05,
                             "percentile_similar_age": 3.7,
@@ -21437,8 +21437,8 @@
                         "Don Rundquist"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1972,
-                        "date": "2026-11-22",
+                        "citation_count": 1981,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 91.02,
                             "percentile_similar_age": 73.47,
@@ -21510,18 +21510,18 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 22,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 13.31,
+                            "percentile": 13.93,
                             "percentile_similar_age": 23.33,
-                            "rank": 283,
+                            "rank": 281,
                             "rank_similar_age": 49,
                             "similar_age_count": 60
                         },
                         "within_application_domain": {
-                            "percentile": 11.74,
+                            "percentile": 12.68,
                             "percentile_similar_age": 28.57,
-                            "rank": 191,
+                            "rank": 189,
                             "rank_similar_age": 28,
                             "similar_age_count": 35
                         }
@@ -21580,8 +21580,8 @@
                         "Mustafa Ustuner"
                     ],
                     "citations_metrics": {
-                        "citation_count": 246,
-                        "date": "2026-11-22",
+                        "citation_count": 247,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 51.39,
                             "percentile_similar_age": 85.71,
@@ -21653,18 +21653,18 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 22,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 13.31,
+                            "percentile": 13.93,
                             "percentile_similar_age": 23.33,
-                            "rank": 284,
+                            "rank": 282,
                             "rank_similar_age": 50,
                             "similar_age_count": 60
                         },
                         "within_application_domain": {
-                            "percentile": 11.74,
+                            "percentile": 12.68,
                             "percentile_similar_age": 28.57,
-                            "rank": 192,
+                            "rank": 190,
                             "rank_similar_age": 29,
                             "similar_age_count": 35
                         }
@@ -21716,8 +21716,8 @@
                         "Yuji Murayama"
                     ],
                     "citations_metrics": {
-                        "citation_count": 204,
-                        "date": "2026-11-22",
+                        "citation_count": 205,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 48.3,
                             "percentile_similar_age": 56.0,
@@ -21781,8 +21781,8 @@
                         "Yuji Murayama"
                     ],
                     "citations_metrics": {
-                        "citation_count": 204,
-                        "date": "2026-11-22",
+                        "citation_count": 205,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 48.3,
                             "percentile_similar_age": 56.0,
@@ -21861,7 +21861,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 1,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 1.86,
                             "percentile_similar_age": 20.83,
@@ -21940,7 +21940,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 1,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 1.86,
                             "percentile_similar_age": 20.83,
@@ -22019,7 +22019,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 1,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 1.86,
                             "percentile_similar_age": 20.83,
@@ -22095,8 +22095,8 @@
                         "Anatoly A. Gitelson"
                     ],
                     "citations_metrics": {
-                        "citation_count": 1100,
-                        "date": "2026-11-22",
+                        "citation_count": 1104,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 84.83,
                             "percentile_similar_age": 64.71,
@@ -22167,7 +22167,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 288,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 52.63,
                             "percentile_similar_age": 20.0,
@@ -22233,7 +22233,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 51,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 20.12,
                             "percentile_similar_age": 25.71,
@@ -22299,7 +22299,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 51,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 20.12,
                             "percentile_similar_age": 25.71,
@@ -22366,12 +22366,12 @@
                         "Tim Danaher"
                     ],
                     "citations_metrics": {
-                        "citation_count": 583,
-                        "date": "2026-11-22",
+                        "citation_count": 586,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 72.14,
+                            "percentile": 72.45,
                             "percentile_similar_age": 92.11,
-                            "rank": 91,
+                            "rank": 90,
                             "rank_similar_age": 4,
                             "similar_age_count": 38
                         },
@@ -22432,7 +22432,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 201,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 47.68,
                             "percentile_similar_age": 39.39,
@@ -22505,7 +22505,7 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 9,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 8.36,
                             "percentile_similar_age": 63.89,
@@ -22605,8 +22605,8 @@
                         "Steven W. Running"
                     ],
                     "citations_metrics": {
-                        "citation_count": 798,
-                        "date": "2026-11-22",
+                        "citation_count": 803,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 79.88,
                             "percentile_similar_age": 100.0,
@@ -22688,8 +22688,8 @@
                         "Steven W. Running"
                     ],
                     "citations_metrics": {
-                        "citation_count": 798,
-                        "date": "2026-11-22",
+                        "citation_count": 803,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 79.88,
                             "percentile_similar_age": 100.0,
@@ -22771,8 +22771,8 @@
                         "Steven W. Running"
                     ],
                     "citations_metrics": {
-                        "citation_count": 798,
-                        "date": "2026-11-22",
+                        "citation_count": 803,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 79.88,
                             "percentile_similar_age": 100.0,
@@ -22854,8 +22854,8 @@
                         "Steven W. Running"
                     ],
                     "citations_metrics": {
-                        "citation_count": 798,
-                        "date": "2026-11-22",
+                        "citation_count": 803,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 79.88,
                             "percentile_similar_age": 100.0,
@@ -22938,8 +22938,8 @@
                         "Steven W. Running"
                     ],
                     "citations_metrics": {
-                        "citation_count": 798,
-                        "date": "2026-11-22",
+                        "citation_count": 803,
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 79.88,
                             "percentile_similar_age": 100.0,
@@ -23006,19 +23006,19 @@
                         "John A Gamon"
                     ],
                     "citations_metrics": {
-                        "citation_count": 2969,
-                        "date": "2026-11-22",
+                        "citation_count": 2980,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 97.83,
+                            "percentile": 96.9,
                             "percentile_similar_age": 97.96,
-                            "rank": 8,
+                            "rank": 11,
                             "rank_similar_age": 2,
                             "similar_age_count": 49
                         },
                         "within_application_domain": {
-                            "percentile": 97.65,
+                            "percentile": 96.24,
                             "percentile_similar_age": 97.56,
-                            "rank": 6,
+                            "rank": 9,
                             "rank_similar_age": 2,
                             "similar_age_count": 41
                         }
@@ -23073,19 +23073,19 @@
                         "John A Gamon"
                     ],
                     "citations_metrics": {
-                        "citation_count": 2969,
-                        "date": "2026-11-22",
+                        "citation_count": 2980,
+                        "date": "2026-11-29",
                         "overall": {
-                            "percentile": 97.83,
+                            "percentile": 96.9,
                             "percentile_similar_age": 97.96,
-                            "rank": 9,
+                            "rank": 12,
                             "rank_similar_age": 3,
                             "similar_age_count": 49
                         },
                         "within_application_domain": {
-                            "percentile": 97.65,
+                            "percentile": 96.24,
                             "percentile_similar_age": 97.56,
-                            "rank": 7,
+                            "rank": 10,
                             "rank_similar_age": 3,
                             "similar_age_count": 41
                         }
@@ -23149,19 +23149,19 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 9,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 8.36,
                             "percentile_similar_age": 63.89,
-                            "rank": 300,
-                            "rank_similar_age": 17,
+                            "rank": 301,
+                            "rank_similar_age": 18,
                             "similar_age_count": 36
                         },
                         "within_application_domain": {
                             "percentile": 6.1,
                             "percentile_similar_age": 65.0,
-                            "rank": 203,
-                            "rank_similar_age": 10,
+                            "rank": 204,
+                            "rank_similar_age": 11,
                             "similar_age_count": 20
                         }
                     },
@@ -23230,19 +23230,19 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 9,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 8.36,
                             "percentile_similar_age": 63.89,
-                            "rank": 301,
-                            "rank_similar_age": 18,
+                            "rank": 302,
+                            "rank_similar_age": 19,
                             "similar_age_count": 36
                         },
                         "within_application_domain": {
                             "percentile": 6.1,
                             "percentile_similar_age": 65.0,
-                            "rank": 204,
-                            "rank_similar_age": 11,
+                            "rank": 205,
+                            "rank_similar_age": 12,
                             "similar_age_count": 20
                         }
                     },
@@ -23306,19 +23306,19 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 9,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 8.36,
                             "percentile_similar_age": 63.89,
-                            "rank": 302,
-                            "rank_similar_age": 19,
+                            "rank": 303,
+                            "rank_similar_age": 20,
                             "similar_age_count": 36
                         },
                         "within_application_domain": {
                             "percentile": 6.1,
                             "percentile_similar_age": 65.0,
-                            "rank": 205,
-                            "rank_similar_age": 12,
+                            "rank": 206,
+                            "rank_similar_age": 13,
                             "similar_age_count": 20
                         }
                     },
@@ -23382,19 +23382,19 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 9,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 8.36,
                             "percentile_similar_age": 63.89,
-                            "rank": 303,
-                            "rank_similar_age": 20,
+                            "rank": 304,
+                            "rank_similar_age": 21,
                             "similar_age_count": 36
                         },
                         "within_application_domain": {
                             "percentile": 6.1,
                             "percentile_similar_age": 65.0,
-                            "rank": 206,
-                            "rank_similar_age": 13,
+                            "rank": 207,
+                            "rank_similar_age": 14,
                             "similar_age_count": 20
                         }
                     },
@@ -23458,19 +23458,19 @@
                     ],
                     "citations_metrics": {
                         "citation_count": 9,
-                        "date": "2026-11-22",
+                        "date": "2026-11-29",
                         "overall": {
                             "percentile": 8.36,
                             "percentile_similar_age": 63.89,
-                            "rank": 304,
-                            "rank_similar_age": 21,
+                            "rank": 305,
+                            "rank_similar_age": 22,
                             "similar_age_count": 36
                         },
                         "within_application_domain": {
                             "percentile": 6.1,
                             "percentile_similar_age": 65.0,
-                            "rank": 207,
-                            "rank_similar_age": 14,
+                            "rank": 208,
+                            "rank_similar_age": 15,
                             "similar_age_count": 20
                         }
                     },
