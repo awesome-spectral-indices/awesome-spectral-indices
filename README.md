@@ -597,6 +597,7 @@ descriptions are also specific to each index.
 - [CLOSDI](https://awesome-spectral-indices.github.io/awesome-spectral-indices/indices/CLOSDI.html): Cloud Shadow Detection Index
 - [CSISWIR](https://awesome-spectral-indices.github.io/awesome-spectral-indices/indices/CSISWIR.html): Cloud Shadow Index with SWIR 1
 - [CSIwoSWIR](https://awesome-spectral-indices.github.io/awesome-spectral-indices/indices/CSIwoSWIR.html): Cloud Shadow Index without SWIR bands
+- [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 25.9M+ structured CSV datasets across 182+ families and 56 native languages via REST API and MCP.
 
 <a id="modality-multispectral-thermal"></a>
 
