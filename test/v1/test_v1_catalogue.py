@@ -130,6 +130,15 @@ def test_evi_and_savi_are_articles():
     assert spindex.SpectralIndices["SAVI"].source.source_metadata.type == "article"
 
 
+def test_dvi_and_rdvi_reference_their_distinct_sources():
+    dvi = spindex.SpectralIndices["DVI"]
+    rdvi = spindex.SpectralIndices["RDVI"]
+
+    assert dvi.formula == "N - R"
+    assert dvi.source.source_link == "https://doi.org/10.1016/0034-4257(79)90013-0"
+    assert rdvi.source.source_link == "https://doi.org/10.1016/0034-4257(94)00114-3"
+
+
 def test_catalogue_domains_and_formula_variables_are_supported():
     supported_domains = set(ApplicationDomain._value2member_map_)
     supported_variables = {
